@@ -14,6 +14,8 @@
 *   **لغة البرمجة:** Python 3.
 *   **المكتبات:** `paramiko` (للاتصال بـ SSH).
 
+![Demo Screenshot](https://raw.githubusercontent.com/aalkarar453-tech/Purple-Team-Lab/main/demo_screenshot.png)
+
 ## 🚀 كيفية التشغيل
 1. تثبيت المتطلبات:
    ```bash
